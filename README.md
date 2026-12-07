@@ -88,4 +88,5 @@ Las secciones centrales del instrumento, que evalúan los síntomas de ametropí
 
 La base de datos final está integrada por 198 variables y 170 registros o instancias, con una edad promedio de 23 años, siendo 18 años la edad mínima y 55 años la edad máxima de muestra. En cuanto a la distribución por sexo, se observó una prevalencia del sexo masculino, representando el 68.8% (n = 117) frente al 31.1% (n = 53) del sexo femenino.
 
+<img width="1167" height="1432" alt="image" src="https://github.com/user-attachments/assets/cc0833b2-6233-4d80-82fe-4b30f9d6843d" />
 
